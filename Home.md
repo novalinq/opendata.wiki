@@ -20,7 +20,18 @@ Since there’s much more to learn about the Titanic and its passengers than is 
 
 Here's an overview of the four tables:
 
-- **passengers:** 📄 [wiki]() 🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/passengers.csv)
-- **tickets:** [wiki]() 🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/tickets.csv)
-- **crew:** [wiki]() 🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/crew.csv)
-- **lifeboats:** [wiki]() 🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/lifeboats.csv)
+- **passengers:**
+📄 [wiki](https://github.com/novalinq/opendata/wiki/titanic_original)
+🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/passengers.csv)
+
+- **tickets:**
+📄 [wiki]()
+🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/tickets.csv)
+
+- **crew:**
+📄 [wiki]()
+🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/crew.csv)
+
+- **lifeboats:**
+📄 [wiki]()
+🔗 [link](https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_schema/lifeboats.csv)

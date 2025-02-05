@@ -1,8 +1,14 @@
-# The original Titanic
-
 **filetype:** csv  
 **#columns:** 14  
-**#rows:** 1309. 
+**#rows:** 1309 
+
+Import the table with this link:
+
+```
+https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_original/titanic.csv
+```
+
+# The original Titanic
 
 This version of the Titanic is quite similar to the one shared by Kaggle for the
 [learning from disaster](https://www.kaggle.com/competitions/titanic)
@@ -10,11 +16,6 @@ competition. However, it has a few additional columns and a complete “survived
 column — which might be quite helpful if you want to achieve a perfect score in
 the competition. 😈
 
-Import the table with this link:
-
-```
-https://raw.githubusercontent.com/novalinq/opendata/main/datasets/titanic/titanic_original/titanic.csv
-```
 
 ## attributes
 

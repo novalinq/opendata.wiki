@@ -1,8 +1,8 @@
 # The original Titanic
 
-**filetype:** csv
-**#columns:** 14
-**#rows:** 1309
+**filetype:** csv  
+**#columns:** 14  
+**#rows:** 1309. 
 
 This version of the Titanic is quite similar to the one shared by Kaggle for the
 [learning from disaster](https://www.kaggle.com/competitions/titanic)
